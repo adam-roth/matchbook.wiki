@@ -73,4 +73,4 @@ Visit the running server in a web browser (by pointing your browser at http(s):/
 
 Now all that's left to do is add a game so that you can get an API key to use in your mobile app(s).  To do this, enter your application's identifier/bundle-id (i.e. something like 'com.\<your company\>.SuperAwesomeGame') and press the 'Add Game' button.  
 
-Your button-clicking skills will be rewarded with a private-key, which you can copy/paste into your native app(s), as discussed in the next section.
+Your button-clicking skills will be rewarded with a private-key, which you can copy/paste into your native app(s), as discussed in the [iOS](https://github.com/adam-roth/matchbook/wiki/iOS-Walkthrough) and [Android](https://github.com/adam-roth/matchbook/wiki/Android-Walkthrough) walkthroughs.
